@@ -154,7 +154,7 @@ Set your bKash, Nagad and SSLCommerz credentials in the functions config. Sandbo
 ## Author
 
 **Fhamid Mottaki Aurnob**
-[LinkedIn](https://linkedin.com/in/fhamid-aurnob-115a8915a) · [GitHub](https://github.com/FhamidAurnob)
+[Portfolio](https://fhamid.netlify.app) · [LinkedIn](https://www.linkedin.com/in/fhamid-aurnob-115a8915a) · [GitHub](https://github.com/FhamidAurnob)
 
 ---
 
